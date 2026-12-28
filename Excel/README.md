@@ -26,8 +26,6 @@ I cleaned the data and built the pivot tables and dashboard in Excel.
 ## 🛠️ Tools
 Excel Tables, Pivot Tables, Pivot Charts, Slicers, formulas
 
-## ⚠️ Limitations
-Some venues appear under more than one name, and one season's findings are not a long-term trend.
 
 # 🏥 Hospital Emergency Room Analysis
 
@@ -59,5 +57,4 @@ I cleaned the data, wrote the formulas and built the pivot tables in Excel.
 ## 🛠️ Tools
 Excel Tables, Pivot Tables, nested `IF` formulas
 
-## ⚠️ Limitations
-The 30-minute delay threshold is a chosen benchmark, not an official standard.
+

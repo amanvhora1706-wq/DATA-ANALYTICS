@@ -33,6 +33,8 @@ Some venues appear under more than one name, and one season's findings are not a
 
 **How long are patients waiting, and how many wait too long?** An Excel analysis of 9,216 visits (April 2023 to October 2024).
 
+![Hospital Dashboard](dashboard.png)
+
 ## ❓ Questions Solved (December 2023, 489 patients)
 | Question | Why it matters | Excel solution | Finding |
 |---|---|---|---|

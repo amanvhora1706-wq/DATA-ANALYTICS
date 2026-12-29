@@ -21,7 +21,6 @@
 - **Practised transformations:** added a country column using simulated locations.
 
 ## ✨ Analysis Covered
-## ✨ Analysis Covered
 | Area | Work done | What I found |
 |---|---|---|
 | Exploration | Distinct values and date ranges | Model years 1982–2015; sales from January 2014 to July 2015 |

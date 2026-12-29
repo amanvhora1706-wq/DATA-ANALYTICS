@@ -73,3 +73,68 @@ I generated the data in Python, set up the PostgreSQL data source, and built the
 
 ## 🛠️ Tools
 Python (NumPy, pandas) · Jupyter Notebook · PostgreSQL · Power BI Desktop · Power Query · DAX
+
+# 🛒 Blinkit Business Analytics (Power BI)
+
+**How is a quick-commerce business performing on sales, customers, products and delivery?** This project uses Power Query, DAX and Power BI to turn 5,000 orders and 2,500 customer records into a four-page interactive report on a Blinkit-style grocery business.
+
+> ⚠️ This is sample data used for portfolio practice. It does not describe the real performance of Blinkit.
+
+📊 [**Power BI File**](https://drive.google.com/file/d/14gQsJq0bPE2EGXah_6DlFcCLj3S7L9sv/view?usp=drive_link) | 🖼️ [**Dashboard**](https://drive.google.com/file/d/1ZgpcF4qSDXYi1d1MUyQShJLPAGdSwhl-/view?usp=drive_link) | 📁 [**Raw Data**](https://drive.google.com/drive/folders/1wFRFLJCScITBCNiGnCd74Ffkxrs4aNFQ?usp=drive_link)
+
+`CSV / Excel` → `Power Query` → `Data model` → `DAX` → `Power BI report`
+
+## ❓ Questions Solved
+| Real-world question | Why it matters | How Power BI answers it | Finding¹ |
+|---|---|---|---|
+| How large is the business? | Sets the scale | KPI cards | **₹11.01M** order value, **5,000** orders |
+| What is a typical order worth? | Guides pricing and offers | Order measures | **₹2,202** average order value |
+| How do customers pay? | Guides payment strategy | Stacked area chart | Card, cash, wallet and UPI are **close to even** |
+| Is marketing paying off? | Guides budget use | Funnel and scatter chart | **1.97x** return on ₹16.32M spend |
+| How satisfied are customers? | Flags service gaps | Rating and sentiment visuals | **3.34 / 5** average rating |
+| Are deliveries on time? | Measures service reliability | KPI cards and line chart | **69.4%** on time |
+| Which categories lead sales? | Guides assortment | Category charts | **Dairy & Breakfast**, then **Pharmacy** |
+| Is stock at healthy levels? | Guides replenishment | Matrix by category | **113 of 268** products are overstocked |
+
+¹ Order, category and marketing figures are calculated from the raw files, covering March 2023 to November 2024.
+
+## 🗄️ Data Sources
+| File | Contents |
+|---|---|
+| `blinkit_orders`, `blinkit_order_items` | Orders, order value, payment method, items and prices |
+| `blinkit_customers`, `blinkit_customer_feedback` | Customer segments, ratings, sentiment, feedback category |
+| `blinkit_products` | Category, brand, price, margin, stock limits |
+| `blinkit_inventory`, `blinkit_inventoryNew` | Stock received and damaged |
+| `blinkit_delivery_performance` | Delivery time, distance, status, delay reason |
+| `blinkit_marketing_performance` | Campaigns, channels, spend, revenue generated |
+| `Category_Icons`, `Rating_Icon` | Images used in the report |
+
+The Power BI model is organised into **fact and dimension tables**, such as `Fact_Order_Sales`, `Fact_Customer_Sales`, `Dim_Products` and `Dim_Delivery`.
+
+## ✨ Report Pages
+| Page | Focus | What it shows |
+|---|---|---|
+| Executive Summary | Business overview | Sales, cost and margin KPIs, payment trend, quarterly results, top states and cities, campaign funnel |
+| Customer Behaviour | Retention and feedback | Segments, ratings, sentiment, feedback categories, customer map |
+| Product Insights | Brands, products and stock | Top and bottom brands, products and categories, stock health |
+| Supply Chain Performance | Delivery and quality | On-time and delay rates, delay reasons, defect and return rates |
+
+## 🔍 Key Findings
+| Area | What I found |
+|---|---|
+| Delivery | 69.4% on time, 20.7% slightly delayed, 9.9% significantly delayed |
+| Customers | 2,172 of 2,500 customers placed an order; 1,492 of them ordered more than once |
+| Segments | Regular (639), Premium (633), New (628) and Inactive (600) are evenly spread |
+| Feedback | Neutral (1,738), Negative (1,642) and Positive (1,620) are close |
+| Marketing | 298K conversions from 2.97M clicks (10.0%) |
+| Stock health | 113 products overstocked, 105 optimal, 50 low |
+
+## 🎛️ Interactivity
+- **Slicers** for year, state, city, registration date, delivery date and payment method
+- **Map visual** of customers by city
+
+## 👤 My Contribution
+I prepared the data in Power Query and built the Power BI data model, DAX measures and report design.
+
+## 🛠️ Tools
+Power BI Desktop · Power Query · DAX · Excel / CSV

@@ -2,8 +2,14 @@
 **Turning raw data into clear answers with Excel, SQL, Python and Power BI.**
 
 ---
-## 📈 Power BI Projects: Interactive Reports
-*Coming soon*
+## 📈[Power BI Projects: Dashboards & Reporting](https://github.com/amanvhora1706-wq/DATA-ANALYTICS/blob/main/PowerBI/README.md)
+
+| Project | Question it answers | Power BI File | Dashboard |
+|---|---|---|---|
+| 🏦 Canadian Big Five Banking Intelligence | How do Canada's Big Five banks compare on transaction value, customers, digital adoption and risk? | [View](https://drive.google.com/file/d/1j8nZ6NQDTLu6WyIwbxnwo4jk61YXoQuD/view?usp=drive_link) | [Dashboard](https://drive.google.com/file/d/1hSuEXtOkVcR33McFGCYN0ITg6FlNTz6L/view?usp=sharing) |
+| 🛒 Blinkit Business Analytics | How is a quick-commerce business performing on sales, customers, products and delivery? | [View](https://drive.google.com/file/d/14gQsJq0bPE2EGXah_6DlFcCLj3S7L9sv/view?usp=drive_link) | [Dashboard](https://drive.google.com/file/d/1ZgpcF4qSDXYi1d1MUyQShJLPAGdSwhl-/view?usp=drive_link) |
+
+**Skills:** Data modelling · Star schema · DAX · Power Query · KPI reporting · Slicers · Bookmarks · Maps · Forecasting
 ---
 
 ## 📘 [PostgreSQL Projects: SQL Analysis & Reporting](https://github.com/amanvhora1706-wq/DATA-ANALYTICS/tree/main/PostgreSQL)

@@ -10,6 +10,7 @@
 | 🛒 Blinkit Business Analytics | How is a quick-commerce business performing on sales, customers, products and delivery? | [View](https://drive.google.com/file/d/14gQsJq0bPE2EGXah_6DlFcCLj3S7L9sv/view?usp=drive_link) | [Dashboard](https://drive.google.com/file/d/1ZgpcF4qSDXYi1d1MUyQShJLPAGdSwhl-/view?usp=drive_link) |
 
 **Skills:** Data modelling · Star schema · DAX · Power Query · KPI reporting · Slicers · Bookmarks · Maps · Forecasting
+
 ---
 
 ## 🐍 Python Projects: Analysis & Automation

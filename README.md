@@ -15,7 +15,14 @@
 ---
 
 ## 🐘 SQL Projects: Querying with PostgreSQL
-*Coming soon*
+📗 [PostgreSQL Projects: SQL Analysis & Reporting](https://github.com/amanvhora1706-wq/DATA-ANALYTICS/tree/main/PostgreSQL)
+
+| Project | Question it answers | Queries | Data |
+| --- | --- | --- | --- |
+| 🚗 Vehicle Sales Analysis | What affects how much a used vehicle sells for? | [View](https://drive.google.com/drive/folders/1vidtO30sN2HCpeitrnjt761_Lt2akKM6?usp=drive_link) | [Raw Data](https://drive.google.com/drive/folders/1yL0uU6jBhm_KCsuoAPRWVWMOohHHn0Xp?usp=drive_link) |
+| 🛒 Sales & Customer Analysis | Where does revenue come from, and what drives it? | [View](https://drive.google.com/drive/folders/11CAlOKwnzg7R5e2DOUzww1ngxnE2oj3W?usp=drive_link) | [Raw Data](https://drive.google.com/drive/folders/168BSdGhC9sDVe2oQMvVxNndjXxE7d005?usp=drive_link) |
+
+**Skills:** Data cleaning · Joins · CTEs · Window Functions · Views · CASE · Date Functions
 
 ---
 

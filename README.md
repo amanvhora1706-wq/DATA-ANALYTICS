@@ -11,11 +11,14 @@
 
 **Skills:** Data modelling · Star schema · DAX · Power Query · KPI reporting · Slicers · Bookmarks · Maps · Forecasting
 
+---
 ## 🐍 [Python Projects: Data Generation & Preparation](https://github.com/amanvhora1706-wq/DATA-ANALYTICS/blob/main/Python/README.md)
 
 | Project | Question it answers | Python Scripts | Raw Data |
 |---|---|---|---|
 | 🏦 Synthetic Banking Data Preparation | How can we create large, connected banking data for analysis without using real customer information? | [View](https://drive.google.com/drive/folders/1THjUnpNLa0z5ga-F9HZxL6Geljuc2Rwf?usp=drive_link) | [Data](https://drive.google.com/drive/folders/1s_s8EADrlft_mHoCwNP453xSA1oIEE-B?usp=drive_link) |
+
+---
 
 **Skills:** pandas · NumPy · Synthetic data generation · Weighted sampling · Data modelling · CSV export · Jupyter Notebook
 

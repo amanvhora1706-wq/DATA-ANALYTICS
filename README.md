@@ -12,6 +12,11 @@
 **Skills:** Data modelling · Star schema · DAX · Power Query · KPI reporting · Slicers · Bookmarks · Maps · Forecasting
 ---
 
+## 🐍 Python Projects: Analysis & Automation
+*Coming soon*
+
+---
+
 ## 📘 [PostgreSQL Projects: SQL Analysis & Reporting](https://github.com/amanvhora1706-wq/DATA-ANALYTICS/tree/main/PostgreSQL)
 
 | Project | Question it answers | Queries | Data |
@@ -21,7 +26,6 @@
 
 **Skills:** Data cleaning · Joins · CTEs · Window Functions · Views · CASE · Date Functions
 
----
 ---
 
 ## 📗 [Excel Projects: Dashboards & Data Cleaning](https://github.com/amanvhora1706-wq/DATA-ANALYTICS/tree/main/Excel)
@@ -33,10 +37,4 @@
 
 **Skills:** Data cleaning · Formulas · Pivot Tables · Pivot Charts · Slicers · Dashboards
 
----
-
-## 🐍 Python Projects: Analysis & Automation
-*Coming soon*
-
----
 

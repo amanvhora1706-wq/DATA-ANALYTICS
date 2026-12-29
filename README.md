@@ -6,8 +6,6 @@
 *Coming soon*
 ---
 
-## 🐘 SQL Projects: Querying with PostgreSQL
-
 ## 📘 [PostgreSQL Projects: SQL Analysis & Reporting](https://github.com/amanvhora1706-wq/DATA-ANALYTICS/tree/main/PostgreSQL)
 
 | Project | Question it answers | Queries | Data |

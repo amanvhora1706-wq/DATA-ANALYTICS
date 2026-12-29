@@ -30,5 +30,4 @@ I wrote and ran the SQL queries for table setup, data preparation and analysis.
 ## 🛠️ Tools
 PostgreSQL: joins, CTEs, views, `CASE`, window functions, date functions
 
-## ⚠️ Limitations
-Countries filled as "India" and simulated quantities are not real data. Revenue findings use the original sales amounts. Some scripts are working notes and may need edits to run.
+
